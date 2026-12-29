@@ -184,6 +184,7 @@ p + p { margin-top: 1.25rem; }
 .contact-list span { font-size: 0.875rem; }
 .contact-list a { font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 2.6vw, 2rem); color: var(--ink); }
 .contact-list a:hover { color: var(--blue); }
+.contact-list a + a { margin-top: 0.25rem; }
 
 /* Table */
 .table-wrap { overflow-x: auto; border-top: 1px solid var(--ink); max-width: 64rem; }
@@ -193,11 +194,13 @@ td:first-child { color: var(--ink); font-weight: 500; white-space: nowrap; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); padding: 3rem 0 2.5rem; font-size: 0.95rem; }
-.footer-inner { display: grid; grid-template-columns: auto 1fr auto; gap: 2rem 3rem; align-items: start; }
+.footer-inner { display: grid; grid-template-columns: auto 1fr; gap: 2rem 3rem; align-items: start; }
 .footer-logo { width: 96px; height: auto; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; }
-.footer-links a:hover, .footer-contact a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 0.3em; }
-.footer-contact { display: grid; gap: 0.25rem; color: var(--ink); }
+.footer-links a:hover, .footer-company a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 0.3em; }
+.footer-company { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.footer-company dt { font-size: 0.8125rem; }
+.footer-company dd { color: var(--ink); overflow-wrap: anywhere; }
 .footer-copy { grid-column: 1 / -1; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: 0.875rem; }
 
 /* Responsive */
@@ -212,6 +215,7 @@ td:first-child { color: var(--ink); font-weight: 500; white-space: nowrap; }
   .defs--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps, .steps--5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-inner { grid-template-columns: 1fr; }
+  .footer-company { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   :root { --space-section: 4rem; }
@@ -225,6 +229,7 @@ td:first-child { color: var(--ink); font-weight: 500; white-space: nowrap; }
   .steps, .steps--5 { grid-template-columns: 1fr; }
   .actions .btn { width: 100%; text-align: center; }
   td:first-child { white-space: normal; }
+  .footer-company { grid-template-columns: 1fr; gap: 0.75rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
