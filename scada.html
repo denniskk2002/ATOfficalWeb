@@ -6,20 +6,24 @@
     <title>AcumenTools SCADA 智能環控系統｜鉉宸有限公司</title>
     <meta name="description" content="AcumenTools SCADA 智能環控系統：在地端集中查看資料中心、機房與智慧建築的設備數據、告警與影像。全台場域總覽、機房圖控、告警管理與規則設定。">
     <meta name="author" content="鉉宸有限公司">
-    <meta name="theme-color" content="#fbfbf9">
+    <meta name="theme-color" content="#f7f5f0">
     <meta property="og:type" content="website">
     <meta property="og:title" content="AcumenTools SCADA 智能環控系統｜鉉宸有限公司">
     <meta property="og:description" content="AcumenTools SCADA 智能環控系統：在地端集中查看資料中心、機房與智慧建築的設備數據、告警與影像。全台場域總覽、機房圖控、告警管理與規則設定。">
     <meta property="og:url" content="https://acumen.tools/scada.html">
+    <link rel="canonical" href="https://acumen.tools/scada.html">
     <meta property="og:image" content="https://acumen.tools/assets/img/logo.png">
     <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
-    <link href="css/styles.css?v=2026-12-30" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
+    <link href="css/styles.css?v=2026-12-30b" rel="stylesheet">
+    <script type="application/ld+json">
+    [{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AcumenTools SCADA 智能環控系統", "applicationCategory": "BusinessApplication", "description": "在地端集中查看資料中心、機房與智慧建築的設備數據、告警與影像。支援 Modbus、OPC-UA、BACnet、MQTT、ONVIF。", "url": "https://acumen.tools/scada.html", "publisher": {"@id": "https://acumen.tools/#organization"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://acumen.tools/"}, {"@type": "ListItem", "position": 2, "name": "SCADA 智能環控", "item": "https://acumen.tools/scada.html"}]}]
+    </script>
 </head>
-<body class="page-scada">
+<body>
     <a class="skip-link" href="#main">跳至主要內容</a>
     <header class="site-header">
         <div class="container header-inner">
@@ -29,172 +33,111 @@
             </a>
             <nav class="site-nav" id="siteNav" aria-label="主要選單">
                 <a href="events.html">策展活動系統</a>
+                <a href="scada.html" aria-current="page">SCADA 智能環控</a>
                 <a href="marketing.html">網路行銷</a>
-                <a href="scada.html">SCADA 智能環控</a>
                 <a href="security.html">資訊安全</a>
-                <a href="index.html#contact">聯絡我們</a>
-                <a class="nav-cta" href="#contact">預約展示</a>
+                <a class="nav-cta" href="#contact">洽談需求</a>
             </nav>
             <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="開啟選單"><span></span><span></span></button>
         </div>
     </header>
 
     <main id="main">
-        <section class="hero hero--image hero--scada" id="top">
+        <section class="hero" id="top">
             <div class="container">
-                <div class="hero-copy">
-                    <p class="crumb crumb--light"><a href="index.html">首頁</a> / SCADA 智能環控</p>
-                    <h1>AcumenTools SCADA<br>智能環控系統</h1>
-                    <p class="lead">在地端集中查看設備數據、告警與影像。適用資料中心、機房環境監控與智慧建築。</p>
-                    <div class="actions">
-                        <a class="btn" href="#contact">預約展示</a>
-                        <a class="link" href="#screens">看產品畫面</a>
+                <p class="crumb"><a href="index.html">首頁</a>　/　SCADA 智能環控</p>
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <h1><span class="nowrap">AcumenTools SCADA</span> <span class="nowrap">智能環控系統</span></h1>
+                        <p class="lead">在地端集中查看設備數據、告警與影像。適用資料中心、機房環境監控與智慧建築，系統與資料都安裝在您自己的機房。</p>
+                        <div class="actions"><a class="btn" href="#contact">預約產品展示</a><a class="text-link" href="#screens">看產品畫面　→</a></div>
                     </div>
+                    <figure class="figure"><img src="assets/img/scada/showcase.jpg" alt="全台場域總覽與機房圖控畫面" width="1600" height="1013"><figcaption>大螢幕總覽與機房圖控（示範資料，設備清單已模糊處理）</figcaption></figure>
                 </div>
             </div>
         </section>
 
-        <section class="section section--flush" id="overview">
+        <section class="section section--white" id="daily">
             <div class="container">
-                <figure class="figure figure--shot figure--wide">
-                    <img src="assets/img/scada/noc-overview.jpg" alt="大螢幕總覽畫面，在台灣地圖上顯示各縣市場域與環境、電力、空調、消防的狀態" width="1600" height="900" fetchpriority="high">
-                    <figcaption>大螢幕總覽：所有場域的狀態放在同一張地圖上（示範資料，設備清單已模糊處理）</figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <section class="section" id="uses">
-            <div class="container">
-                <div class="section-head"><h2>每天的三件事：查看、判讀、處理</h2></div>
-                <dl class="defs">
-                    <div><dt>查看</dt><dd>儀表板與圖控畫面把溫度、電力、空調、門禁與攝影機影像放在同一個地方，值班人員不必逐台設備確認。</dd></div>
-                    <div><dt>判讀</dt><dd>圖控與歷史紀錄，看出哪一台設備正在偏離正常範圍，以及從什麼時候開始。</dd></div>
-                    <div><dt>處理</dt><dd>異常發生時依規則產生告警並通知，人員的確認與處置會留下紀錄。</dd></div>
-                </dl>
-            </div>
-        </section>
-
-        <section class="section section--tinted" id="how">
-            <div class="container">
-                <div class="section-head">
-                    <h2>運作方式</h2>
-                    <p>從看見異常、自動處理，到權限與紀錄。</p>
-                </div>
-                <div class="gallery">
-                    <figure class="figure figure--shot">
-                        <img src="assets/img/scada/insight.jpg" alt="儀表板趨勢比對與告警彈出通知的示意畫面" width="1376" height="630" loading="lazy">
-                        <figcaption>數據洞察與即時告警：跨點位比對歷史數據，異常直接在大螢幕彈出通知。</figcaption>
-                    </figure>
-                    <figure class="figure figure--shot">
-                        <img src="assets/img/scada/alarm-lifecycle.jpg" alt="告警發生、通報、處置、工單閉環的流程示意" width="1376" height="630" loading="lazy">
-                        <figcaption>告警閉環：發生與分級、多通路通報、處置與擱置、工單閉環。</figcaption>
-                    </figure>
-                    <figure class="figure figure--shot">
-                        <img src="assets/img/scada/rules-nocode.jpg" alt="規則引擎：觸發條件與執行動作的對應示意" width="1376" height="630" loading="lazy">
-                        <figcaption>規則設定：用「如果…就…」設定條件與動作，不必寫程式。</figcaption>
-                    </figure>
-                    <figure class="figure figure--shot">
-                        <img src="assets/img/scada/governance.jpg" alt="角色權限、個人化介面與操作紀錄的示意" width="1376" height="630" loading="lazy">
-                        <figcaption>權限與紀錄：角色權限細分、深淺色介面切換、完整操作紀錄。</figcaption>
-                    </figure>
+                <h2 class="section-title">每天的三件事：<span class="nowrap">查看、判讀、處理</span></h2>
+                <div class="grid-3">
+                    <div class="item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg><h3>查看</h3><p>儀表板與圖控畫面把溫度、電力、空調、門禁與攝影機影像放在同一個地方，值班人員不必逐台設備確認。</p></div>
+                    <div class="item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><h3>判讀</h3><p>圖控與歷史紀錄，看出哪一台設備正在偏離正常範圍，以及從什麼時候開始。</p></div>
+                    <div class="item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><h3>處理</h3><p>異常發生時依規則產生告警並通知，人員的確認與處置會留下紀錄。</p></div>
                 </div>
             </div>
         </section>
 
         <section class="section" id="screens">
-            <div class="container">
-                <div class="section-head"><h2>產品畫面</h2></div>
-                <div class="shots" data-tabs>
-                    <div class="shots-tabs" role="tablist" aria-label="產品畫面">
-                        <button type="button" role="tab" aria-selected="true" aria-controls="shot-1" id="tab-1">全台場域總覽</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="shot-2" id="tab-2" tabindex="-1">機房圖控</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="shot-3" id="tab-3" tabindex="-1">告警管理</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="shot-4" id="tab-4" tabindex="-1">規則設定</button>
-                        <button type="button" role="tab" aria-selected="false" aria-controls="shot-5" id="tab-5" tabindex="-1">角色權限</button>
-                    </div>
-                    <div class="shots-panels">
-                        <figure class="figure figure--shot" role="tabpanel" tabindex="0" id="shot-1" aria-labelledby="tab-1"><img src="assets/img/scada/noc-overview.jpg" alt="大螢幕總覽畫面，在台灣地圖上顯示各縣市場域與環境、電力、空調、消防的狀態" width="1600" height="900" loading="eager"><figcaption>大螢幕總覽：所有場域的狀態放在同一張地圖上，斷線與異常一眼看見。（示範資料）</figcaption></figure>
-                        <figure class="figure figure--shot" role="tabpanel" tabindex="0" id="shot-2" aria-labelledby="tab-2" hidden><img src="assets/img/scada/floorplan.jpg" alt="機房 3D 圖控畫面，顯示溫濕度、漏水、煙霧、門禁與攝影機的位置和數值" width="1400" height="1226" loading="lazy"><figcaption>機房圖控：溫濕度、漏水、煙霧、門禁與攝影機都標在機房平面上，數值即時更新。（示範資料）</figcaption></figure>
-                        <figure class="figure figure--shot" role="tabpanel" tabindex="0" id="shot-3" aria-labelledby="tab-3" hidden><img src="assets/img/scada/alarm-management.jpg" alt="告警管理頁面，依嚴重度統計並列出待處理的告警" width="1340" height="650" loading="lazy"><figcaption>告警依嚴重度排列，可以確認、擱置或靜音，並保留歷史紀錄。（示範資料）</figcaption></figure>
-                        <figure class="figure figure--shot" role="tabpanel" tabindex="0" id="shot-4" aria-labelledby="tab-4" hidden><img src="assets/img/scada/rule-engine.jpg" alt="新增規則表單" width="800" height="735" loading="lazy"><figcaption>設定「什麼情況、持續多久、要做什麼」，例如溫度過高就通知值班人員。（示範資料）</figcaption></figure>
-                        <figure class="figure figure--shot" role="tabpanel" tabindex="0" id="shot-5" aria-labelledby="tab-5" hidden><img src="assets/img/scada/roles-rbac.jpg" alt="角色管理列表" width="1340" height="540" loading="lazy"><figcaption>依功能、角色、設備、部門與場域決定誰能看、誰能操作，操作會留下紀錄。（示範資料）</figcaption></figure>
-                    </div>
+            <div class="container screens">
+                <h2>產品畫面</h2>
+                <figure class="figure"><img src="assets/img/scada/noc-overview.jpg" alt="大螢幕全台場域總覽畫面" width="1600" height="900" loading="lazy"><figcaption>大螢幕總覽：所有場域的狀態放在同一張地圖上，斷線與異常一眼看見。（示範資料）</figcaption></figure>
+                <div class="grid-2">
+                    <figure class="figure figure--crop"><img src="assets/img/scada/floorplan.jpg" alt="機房圖控畫面" width="1400" height="1226" loading="lazy" style="object-position:center 25%"><figcaption>機房圖控：溫濕度、漏水、煙霧、門禁與攝影機都標在機房平面上，數值即時更新。（示範資料）</figcaption></figure>
+                    <figure class="figure figure--crop"><img src="assets/img/scada/alarm-management.jpg" alt="告警管理畫面" width="1340" height="650" loading="lazy" style="object-position:left top"><figcaption>告警管理：依嚴重度排列，可以確認、擱置或靜音，並保留歷史紀錄。（示範資料）</figcaption></figure>
                 </div>
             </div>
         </section>
 
-        <section class="section section--tinted" id="specs">
+        <section class="section section--white" id="specs">
             <div class="container">
-                <div class="section-head"><h2>規格與能力</h2></div>
-                <dl class="defs">
-                    <div><dt>地端部署</dt><dd>系統與資料都安裝在您自己的機房。</dd></div>
-                    <div><dt>5,000～20,000 個 I/O 點位</dt><dd>一個「點位」就是一個量測或控制項目，例如一支溫度計的讀數。</dd></div>
-                    <div><dt>支援五種通訊協定</dt><dd>Modbus、OPC-UA、BACnet、MQTT、ONVIF，涵蓋常見的機房設備、建築自動化與攝影機。</dd></div>
-                    <div><dt>告警與權限</dt><dd>告警依嚴重度分級並保留紀錄；權限依功能、角色、設備、部門與場域五個維度授權，操作留下紀錄。</dd></div>
-                    <div><dt>備援</dt><dd>採 Warm Standby 備援，主系統異常時由備援系統接手。</dd></div>
-                    <div><dt>斷線暫存補傳</dt><dd>資料擷取端與監控核心斷線時，資料先暫存在資料擷取設備，恢復連線後自動補傳。</dd></div>
-                </dl>
+                <h2 class="section-title">規格與能力</h2>
+                <div class="grid-3">
+                    <div class="item"><h3>地端部署</h3><p>系統與資料都安裝在您自己的機房。</p></div>
+                    <div class="item"><h3>5,000～20,000 個 I/O 點位</h3><p>一個「點位」就是一個量測或控制項目，例如一支溫度計的讀數。</p></div>
+                    <div class="item"><h3>支援五種通訊協定</h3><p>Modbus、OPC-UA、BACnet、MQTT、ONVIF，涵蓋常見的機房設備、建築自動化與攝影機。</p></div>
+                    <div class="item"><h3>告警與權限</h3><p>告警依嚴重度分級並保留紀錄；權限依功能、角色、設備、部門與場域五個維度授權。</p></div>
+                    <div class="item"><h3>備援</h3><p>採 Warm Standby 備援，主系統異常時由備援系統接手。</p></div>
+                    <div class="item"><h3>斷線暫存補傳</h3><p>資料擷取端與監控核心斷線時，資料先暫存，恢復連線後自動補傳。</p></div>
+                </div>
             </div>
         </section>
 
         <section class="section" id="standards">
-            <div class="container">
-                <div class="section-head">
-                    <h2>設計依據</h2>
-                    <p>產品設計時參考的標準與對應的功能，非第三方認證。</p>
-                </div>
-                <div class="table-wrap">
-                    <table>
-                        <thead><tr><th>標準</th><th>對應的設計</th></tr></thead>
-                        <tbody>
-                            <tr><td>ISA-18.2 告警管理</td><td>告警生命週期（作用中、已確認、擱置、靜音）、嚴重度分級、歷史紀錄</td></tr>
-                            <tr><td>ISA-95 命名規範</td><td>場域、設備、點位的階層命名，方便跨系統整合與報表</td></tr>
-                            <tr><td>ISA-101 人機介面設計</td><td>圖控畫面以低飽和度底色與狀態色突顯異常，減少視覺雜訊</td></tr>
-                            <tr><td>IEC 62443 安全等級 SL1</td><td>以 SL1 為設計依據：帳號與角色權限、操作紀錄、支援地端部署。實際等級需依場域評估</td></tr>
-                        </tbody>
-                    </table>
-                </div>
+            <div class="container split">
+                <div class="stack"><h2>設計依據</h2><p>產品設計時參考的標準與對應的功能，非第三方認證。</p></div>
+                <dl class="rows rows--stack"><div><dt>ISA-18.2 告警管理</dt><dd>告警生命週期（作用中、已確認、擱置、靜音）、嚴重度分級、歷史紀錄</dd></div><div><dt>ISA-95 命名規範</dt><dd>場域、設備、點位的階層命名，方便跨系統整合與報表</dd></div><div><dt>ISA-101 人機介面設計</dt><dd>圖控畫面以低飽和度底色與狀態色突顯異常，減少視覺雜訊</dd></div><div><dt>IEC 62443 安全等級 SL1</dt><dd>以 SL1 為設計依據：帳號與角色權限、操作紀錄、支援地端部署。實際等級需依場域評估</dd></div></dl>
             </div>
         </section>
 
-        <section class="section contact" id="contact">
-            <div class="container contact-inner">
-                <div>
+        <section class="section section--white contact" id="contact">
+            <div class="container split split--end">
+                <div class="stack">
                     <h2>安排一次產品展示</h2>
                     <p>告訴我們場域規模、既有設備與監控需求，我們會安排展示並提出導入建議。</p>
                 </div>
-                <ul class="contact-list">
-                    <li><span>電話</span><a href="tel:+886908015534">0908015534</a><a href="tel:+886939859821">0939859821</a></li>
-                    <li><span>電子郵件</span><a href="mailto:dennis@acumen.tools">dennis@acumen.tools</a></li>
-                </ul>
+                <dl class="contact-list">
+                    <div><dt>電話</dt><dd><a href="tel:+886908015534">0908015534</a><a href="tel:+886939859821">0939859821</a></dd></div>
+                    <div><dt>電子郵件</dt><dd><a href="mailto:dennis@acumen.tools">dennis@acumen.tools</a></dd></div>
+                </dl>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="container footer-inner">
-            <div class="footer-brand">
-                <img class="footer-logo" src="assets/img/logo.png" alt="acμmen.tools 鉉宸有限公司" width="396" height="280">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand"><span class="footer-mark"><img src="assets/img/logo-mark.png" alt="" width="199" height="199"></span>鉉宸有限公司</div>
+                <dl class="footer-company" aria-label="公司資訊">
+                    <div><dt>公司名稱</dt><dd>鉉宸有限公司</dd></div>
+                    <div><dt>統一編號</dt><dd>52818756</dd></div>
+                    <div><dt>地址</dt><dd>114031 台北市內湖區新明路183號</dd></div>
+                    <div><dt>電話</dt><dd><a href="tel:+886908015534">0908015534</a>、<a href="tel:+886939859821">0939859821</a></dd></div>
+                    <div><dt>電子郵件</dt><dd><a href="mailto:dennis@acumen.tools">dennis@acumen.tools</a></dd></div>
+                </dl>
             </div>
             <nav class="footer-links" aria-label="頁尾選單">
                 <a href="index.html">首頁</a>
                 <a href="events.html">策展活動系統</a>
-                <a href="marketing.html">網路行銷</a>
                 <a href="scada.html">SCADA 智能環控</a>
+                <a href="marketing.html">網路行銷</a>
                 <a href="security.html">資訊安全</a>
-                <a href="index.html#process">合作流程</a>
+                <a href="index.html#faq">常見問題</a>
             </nav>
-            <dl class="footer-company" aria-label="公司資訊">
-                <div><dt>公司名稱</dt><dd>鉉宸有限公司</dd></div>
-                <div><dt>統一編號</dt><dd>52818756</dd></div>
-                <div><dt>地址</dt><dd>114031 台北市內湖區新明路183號</dd></div>
-                <div><dt>電話</dt><dd><a href="tel:+886908015534">0908015534</a>、<a href="tel:+886939859821">0939859821</a></dd></div>
-                <div><dt>電子郵件</dt><dd><a href="mailto:dennis@acumen.tools">dennis@acumen.tools</a></dd></div>
-            </dl>
-            <p class="footer-copy">© 2021–<span id="year">2026</span> 鉉宸有限公司</p>
+            <p class="footer-copy">© 2021–<span id="year">2026</span> 鉉宸有限公司 acμmen.tools</p>
         </div>
     </footer>
 
-    <script src="js/scripts.js?v=2026-12-30" defer></script>
+    <script src="js/scripts.js?v=2026-12-30b" defer></script>
 </body>
 </html>
